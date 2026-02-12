@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline';">
+    <title>Für dich Maus ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="landing-container" class="container landing-stack">
+        <!-- 1. Heading -->
+        <h1 class="fade-in">ONCE AGAIN</h1>
+
+        <!-- 2. Text / Poem -->
+        <div class="poem-wrapper fade-in-delay">
+            <p>Good morning my baby-love , my baby-boo-thing 😎❤️,</p>
+            <p>I have a dream of you and me like 💫</p>
+            <p class="king-line">🤴🏾---->Martin Luther King<----🤴🏾 </p>
+                    <p>Being together in love spending an evening ❣️</p>
+                    <p>Therefore I need to ask you one short line :</p>
+        </div>
+
+        <!-- 3. Hint -->
+        <p class="hint-text bounce" style="margin: 1rem 0;">👇 make the right choice baby 👇</p>
+
+        <!-- 4. Image -->
+        <div class="meme-wrapper fade-in-delay-2">
+            <img src="kanye_valentine.jpg" alt="Will you be my Valentine?" class="meme-image">
+
+            <!-- Invisible click overlays for the boxes -->
+            <div id="yes-overlay" class="click-overlay" onclick="handleTick()"></div>
+
+            <!-- The Hand-drawn Tick Mark (Hidden by default) -->
+            <div id="tick-mark" class="tick hidden">✓</div>
+        </div>
+    </div>
+
+    <!-- AGB Container (Hidden initially) -->
+    <div id="agb-container" class="container hidden">
+        <h2>Geschäftsbedingungen</h2>
+        <div class="agb-card">
+            <p><strong>§1. Vertragsgegenstand</strong><br>
+                Mit dem Ankreuzen dieses Kästchens verpflichtest du dich unwiderruflich, mein Valentine zu sein.</p>
+
+            <p><strong>§2. Rücktrittsrecht</strong><br>
+                Ein Rücktritt vom Vertrag ist ausgeschlossen. Gekauft wie gesehen. ❤️</p>
+
+            <p><strong>§3. Zahlungsweise</strong><br>
+                Die Bezahlung erfolgt in Form von Liebe, Kuscheln und Küsschen.</p>
+
+            <p style="margin-top: 15px; font-size: 0.9rem;">
+                <a href="AGB.pdf" target="_blank" style="color: var(--btn-color); text-decoration: underline;">
+                    📄 Original AGB als PDF anzeigen
+                </a>
+            </p>
+        </div>
+
+        <div class="checkbox-wrapper">
+            <input type="checkbox" id="agb-check" onchange="toggleContinue()">
+            <label for="agb-check">Ich habe die AGB gelesen und akzeptiere mein Schicksal.</label>
+        </div>
+
+        <button id="btn-continue" class="btn big-btn disabled" onclick="handleAGBContinue()" disabled>
+            Weiter
+        </button>
+    </div>
+
+    <!-- Success Container (Hidden initially) -->
+    <div id="success-container" class="container hidden">
+        <h1>JAAA! YEAAAAH! ❤️</h1>
+        <p>Das war die richtige Entscheidung mein Schatz ❤️ (und auch die einzige)</p>
+
+        <button class="btn big-btn" onclick="downloadICS()">
+            Valentinstag eintragen 📅
+        </button>
+
+        <div id="success-message">
+            <p>Ich liebe dich! 🌹</p>
+        </div>
+    </div>
+
+    <footer>Von Hakeem für seine Süßmaus</footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
